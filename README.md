@@ -8,6 +8,10 @@ Pokédex em React com os 151 Pokémon da primeira geração e 12 treinadores com
 
 ![Tela da Pokédex com busca, filtros por tipo e cards](docs/pokedex.png)
 
+| Detalhes do Charizard | Aba de treinadores |
+|---|---|
+| ![Detalhes do Charizard](docs/telas/detalhes.png) | ![Aba de treinadores](docs/telas/treinadores.png) |
+
 ## Funcionalidades
 
 - Busca por nome ou número
